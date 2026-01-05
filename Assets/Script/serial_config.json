@@ -1,0 +1,15 @@
+{
+  "portName": "COM3",
+  "baudRate": 115200,
+  "readTimeoutMs": 100,
+  "bufferTime": 0.12,
+  "maxExtrapolation": 0.06,
+  "deadzone": 0.05,
+  "smoothingAlpha": 0.2,
+  "timeoutSeconds": 0.5,
+  "immediateZeroOnTimeout": true,
+  "useVirtualInput": true,
+  "autoReload": true,
+  "reloadCheckInterval": 1.0,
+  "configFileName": "serial_config.json"
+}
